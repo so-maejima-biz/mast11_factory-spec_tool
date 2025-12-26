@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factory Spec Converter 操作マニュアル（Mac版）</title>
+    <style>
+        /* ===== Base Styles ===== */
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #eff6ff;
+            --secondary: #64748b;
+            --success: #22c55e;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --text: #1e293b;
+            --text-light: #64748b;
+            --bg: #ffffff;
+            --bg-subtle: #f8fafc;
+            --border: #e2e8f0;
+            --shadow: 0 1px 3px rgba(0,0,0,0.1);
+            --shadow-lg: 0 4px 12px rgba(0,0,0,0.15);
+            --radius: 8px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+        }
+
+        /* ===== Header & Navigation ===== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .version-badge {
+            background: var(--primary-light);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* ===== Sidebar Navigation ===== */
+        .sidebar {
+            position: fixed;
+            top: 60px;
+            left: 0;
+            width: 280px;
+            height: calc(100vh - 60px);
+            overflow-y: auto;
+            padding: 24px 16px;
+            background: var(--bg-subtle);
+            border-right: 1px solid var(--border);
+        }
+
+        .sidebar-title {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .nav-list {
+            list-style: none;
+        }
+
+        .nav-item {
+            margin-bottom: 4px;
+        }
+
+        .nav-link {
+            display: block;
+            padding: 8px 12px;
+            color: var(--text);
+            text-decoration: none;
+            border-radius: var(--radius);
+            font-size: 0.9375rem;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            background: var(--primary-light);
+            color: var(--primary);
+        }
+
+        .nav-link.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .nav-sub {
+            list-style: none;
+            padding-left: 16px;
+            margin-top: 4px;
+        }
+
+        .nav-sub .nav-link {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        /* ===== Main Content ===== */
+        main {
+            margin-left: 280px;
+            margin-top: 60px;
+            padding: 48px;
+            max-width: calc(100% - 280px);
+        }
+
+        .content {
+            max-width: 800px;
+        }
+
+        /* ===== Typography ===== */
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 48px;
+            margin-bottom: 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--primary);
+            color: var(--text);
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        h4 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+        }
+
+        p {
+            margin-bottom: 16px;
+        }
+
+        /* ===== Callout / Info Box ===== */
+        .callout {
+            padding: 16px 20px;
+            border-radius: var(--radius);
+            margin-bottom: 24px;
+            border-left: 4px solid;
+        }
+
+        .callout-info {
+            background: var(--primary-light);
+            border-color: var(--primary);
+        }
+
+        .callout-warning {
+            background: #fffbeb;
+            border-color: var(--warning);
+        }
+
+        .callout-danger {
+            background: #fef2f2;
+            border-color: var(--danger);
+        }
+
+        .callout-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        /* ===== Format Badge ===== */
+        .format-badges {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .format-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: var(--radius);
+            font-weight: 500;
+            font-size: 0.9375rem;
+        }
+
+        .format-badge.mizuno {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .format-badge.mikihouse {
+            background: #fce7f3;
+            color: #9d174d;
+        }
+
+        /* ===== Steps ===== */
+        .steps {
+            counter-reset: step;
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .step {
+            position: relative;
+            padding-left: 48px;
+            margin-bottom: 24px;
+        }
+
+        .step::before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 32px;
+            height: 32px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        /* ===== Tables ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 24px;
+            font-size: 0.9375rem;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border: 1px solid var(--border);
+        }
+
+        th {
+            background: var(--bg-subtle);
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        tr:nth-child(even) {
+            background: var(--bg-subtle);
+        }
+
+        /* ===== Code ===== */
+        code {
+            font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+            font-size: 0.875em;
+            background: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #0f172a;
+        }
+
+        pre {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 16px 20px;
+            border-radius: var(--radius);
+            overflow-x: auto;
+            margin-bottom: 24px;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        pre code {
+            background: none;
+            padding: 0;
+            color: inherit;
+        }
+
+        /* ===== Lists ===== */
+        ul, ol {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        li > ul, li > ol {
+            margin-top: 8px;
+            margin-bottom: 0;
+        }
+
+        /* ===== Q&A Section ===== */
+        .qa-item {
+            margin-bottom: 24px;
+            padding: 20px;
+            background: var(--bg-subtle);
+            border-radius: var(--radius);
+        }
+
+        .qa-question {
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .qa-question::before {
+            content: "Q";
+            background: var(--primary);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .qa-answer {
+            padding-left: 32px;
+        }
+
+        .qa-answer::before {
+            content: "A";
+            background: var(--success);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+
+        /* ===== File Tree ===== */
+        .file-tree {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 16px 20px;
+            font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+            font-size: 0.875rem;
+            line-height: 1.8;
+            margin-bottom: 24px;
+        }
+
+        .file-tree .folder {
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .file-tree .file {
+            color: var(--text);
+        }
+
+        .file-tree .arrow {
+            color: var(--success);
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            margin-top: 64px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1024px) {
+            .sidebar {
+                display: none;
+            }
+            main {
+                margin-left: 0;
+                max-width: 100%;
+                padding: 32px 24px;
+            }
+        }
+
+        /* ===== Print ===== */
+        @media print {
+            header, .sidebar {
+                display: none;
+            }
+            main {
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">Factory Spec Converter</a>
+            <span class="version-badge">v3.0 | Mac版</span>
+        </div>
+    </header>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <p class="sidebar-title">目次</p>
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#setup" class="nav-link">1. 初回セットアップ</a></li>
+            <li class="nav-item"><a href="#launch" class="nav-link">2. ツールの起動</a></li>
+            <li class="nav-item">
+                <a href="#convert" class="nav-link">3. 変換作業</a>
+                <ul class="nav-sub">
+                    <li class="nav-item"><a href="#format-select" class="nav-link">3-0. フォーマット選択</a></li>
+                    <li class="nav-item"><a href="#mizuno" class="nav-link">3-1. Mizuno 変換</a></li>
+                    <li class="nav-item"><a href="#mikihouse" class="nav-link">3-2. Mikihouse 変換</a></li>
+                    <li class="nav-item"><a href="#error" class="nav-link">3-3. エラー対応</a></li>
+                    <li class="nav-item"><a href="#output" class="nav-link">3-4. 出力場所</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="#unknown-parts" class="nav-link">4. 未知部品への対応</a></li>
+            <li class="nav-item"><a href="#unknown-colors" class="nav-link">5. 未知の色への対応</a></li>
+            <li class="nav-item"><a href="#tpg" class="nav-link">6. TPGコード対応</a></li>
+            <li class="nav-item"><a href="#exit" class="nav-link">7. ツールの終了</a></li>
+            <li class="nav-item"><a href="#troubleshooting" class="nav-link">8. トラブルシューティング</a></li>
+            <li class="nav-item"><a href="#support" class="nav-link">9. サポート</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="content">
+            <h1>Factory Spec Converter<br>操作マニュアル（Mac版）</h1>
+            <p>このマニュアルでは、Factory Spec Converter の導入から日常の使い方までを説明します。</p>
+
+            <div class="format-badges">
+                <span class="format-badge mizuno">Mizuno フォーマット</span>
+                <span class="format-badge mikihouse">Mikihouse フォーマット</span>
+            </div>
+
+            <!-- Section 1: Setup -->
+            <h2 id="setup">1. 初回セットアップ（最初の1回だけ）</h2>
+
+            <h3>1-1. Pythonのインストール</h3>
+            <p>お使いのMacにPythonがインストールされているか確認します。</p>
+
+            <ol class="steps">
+                <li class="step"><strong>Finder</strong> を開く</li>
+                <li class="step">メニューから <strong>移動</strong> → <strong>ユーティリティ</strong> を選択</li>
+                <li class="step"><strong>ターミナル</strong> をダブルクリックして開く</li>
+                <li class="step">以下を入力して Enter キーを押す：
+                    <pre><code>python3 --version</code></pre>
+                </li>
+                <li class="step">結果を確認：
+                    <ul>
+                        <li><code>Python 3.x.x</code> と表示されたら → <strong>インストール済み</strong>（1-2へ進む）</li>
+                        <li><code>command not found</code> と表示されたら → <strong>未インストール</strong>（以下の手順でインストール）</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>Pythonのインストール手順</h4>
+            <ol>
+                <li>ブラウザで <code>https://www.python.org/downloads/</code> を開く</li>
+                <li>黄色の「Download Python 3.x.x」ボタンをクリック</li>
+                <li>ダウンロードしたファイル（<code>python-3.x.x-macos...pkg</code>）をダブルクリック</li>
+                <li>インストーラーの指示に従って進める（基本的に「続ける」をクリック）</li>
+                <li>インストール完了後、ターミナルを <strong>一度閉じて再度開く</strong></li>
+                <li><code>python3 --version</code> で確認</li>
+            </ol>
+
+            <h3>1-2. ツールの配置</h3>
+            <ol>
+                <li>受け取った <code>factory_spec_converter.zip</code> をダブルクリックして展開</li>
+                <li>展開されたフォルダ <code>factory_spec_converter</code> を好きな場所に移動
+                    <ul>
+                        <li>おすすめ: <strong>書類</strong>フォルダ</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <!-- Section 2: Launch -->
+            <h2 id="launch">2. ツールの起動</h2>
+
+            <h3>2-1. 起動方法</h3>
+            <ol>
+                <li><code>factory_spec_converter</code> フォルダを開く</li>
+                <li><code>start.command</code> をダブルクリック</li>
+            </ol>
+
+            <h4>初回起動時の注意</h4>
+            <div class="callout callout-warning">
+                <p class="callout-title">セキュリティ警告が表示された場合</p>
+                <p>初めて <code>start.command</code> を実行すると、以下のメッセージが表示されることがあります：</p>
+                <p><em>「"start.command"は、開発元を確認できないため開けません」</em></p>
+            </div>
+
+            <p>この場合：</p>
+            <ol>
+                <li><strong>システム環境設定</strong> → <strong>セキュリティとプライバシー</strong> を開く</li>
+                <li>「ダウンロードしたアプリケーションの実行許可」の下に「"start.command"は開発元を確認できないため...」と表示されている</li>
+                <li><strong>「このまま開く」</strong> をクリック</li>
+                <li>確認ダイアログで <strong>「開く」</strong> をクリック</li>
+            </ol>
+            <p>※ この操作は初回のみ必要です</p>
+
+            <h3>2-2. 起動後の動作</h3>
+            <ol>
+                <li>ターミナルウィンドウが開き、セットアップが始まります</li>
+                <li><strong>初回のみ</strong>: 必要なパッケージのインストールに <strong>2〜5分</strong> かかります</li>
+                <li>完了すると自動的にブラウザが開きます</li>
+                <li>「Factory Spec Converter」画面が表示されれば成功です</li>
+            </ol>
+
+            <!-- Section 3: Convert -->
+            <h2 id="convert">3. 変換作業</h2>
+
+            <h3 id="format-select">3-0. 出力フォーマットの選択</h3>
+            <div class="callout callout-info">
+                <p>画面上部に <strong>「Mizuno」</strong> と <strong>「Mikihouse」</strong> のタブがあります。<br>
+                変換したいフォーマットのタブをクリックして選択してください。</p>
+            </div>
+
+            <!-- Mizuno -->
+            <h3 id="mizuno">3-1. Mizuno フォーマットの変換（4ステップ）</h3>
+            <p><span class="format-badge mizuno">Mizuno タブ</span> を選択して操作します。</p>
+
+            <h4>ステップ1: ファイルを選択</h4>
+            <ol>
+                <li><strong>「1. ファイルを選択」</strong> エリアで:
+                    <ul>
+                        <li><code>factory_spec.xlsx</code> をドラッグ＆ドロップ</li>
+                        <li>または「Browse files」をクリックしてファイルを選択</li>
+                    </ul>
+                </li>
+                <li><strong>「ファイルを読み込む」</strong> ボタンをクリック
+                    <ul>
+                        <li>ファイルが解析され、メタデータ編集画面が表示されます</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>ステップ2: メタデータを確認・編集</h4>
+            <p>ファイル読み込み後、<strong>「2. メタデータ編集」</strong> セクションが表示されます。<br>
+            各項目を確認し、必要に応じて編集してください：</p>
+
+            <p><strong>基本情報</strong></p>
+            <table>
+                <thead>
+                    <tr><th>項目</th><th>説明</th><th>自動入力</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>SEASON</td><td>シーズンコード（例: 26SS）</td><td>デフォルト: 26SS</td></tr>
+                    <tr><td>CUSTOMER</td><td>顧客名</td><td>ファイルから取得</td></tr>
+                    <tr><td>PLAN NO.</td><td>プレフィックス部分（色コードは自動付加）</td><td>ファイルから取得</td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>製品情報</strong></p>
+            <table>
+                <thead>
+                    <tr><th>項目</th><th>説明</th><th>自動入力</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>CATEGORY</td><td>製品カテゴリ（例: RUNNING, WALKING）</td><td>手動入力</td></tr>
+                    <tr><td>NICKNAME</td><td>製品ニックネーム（例: WAVE FRD WP）</td><td>手動入力</td></tr>
+                    <tr><td>GENDER</td><td>性別区分</td><td>選択</td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>サイズ・仕様</strong></p>
+            <table>
+                <thead>
+                    <tr><th>項目</th><th>説明</th><th>自動入力</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>SAMPLE SIZE</td><td>サンプルサイズ（例: 27.0）</td><td>ファイルから取得</td></tr>
+                    <tr><td>SIZE RANGE</td><td>サイズ範囲（例: 25.0-29.0）</td><td>ファイルから取得</td></tr>
+                    <tr><td>LAST</td><td>ラスト番号</td><td>ファイルから取得</td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>生産情報</strong>（「生産情報」を展開して編集）</p>
+            <table>
+                <thead>
+                    <tr><th>項目</th><th>説明</th><th>自動入力</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>COUNTRY</td><td>生産国</td><td>デフォルト: VIETNAM</td></tr>
+                    <tr><td>FACTORY</td><td>工場コード</td><td>デフォルト: MEC</td></tr>
+                </tbody>
+            </table>
+
+            <h4>ステップ3: 変換を実行</h4>
+            <ol>
+                <li><strong>「3. 変換実行」</strong> セクションで:
+                    <ul>
+                        <li><strong>出力ファイル名</strong> を入力（デフォルト: <code>mizuno_generated.xlsx</code>）</li>
+                        <li><strong>「変換開始」</strong> ボタンをクリック</li>
+                        <li>進捗バーで処理状況が表示されます</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>ステップ4: 結果をダウンロード</h4>
+            <ol>
+                <li>変換が完了すると:
+                    <ul>
+                        <li>画面に「変換が完了しました」と表示される</li>
+                        <li><strong>「4. 変換結果」</strong> セクションに「ダウンロード」ボタンが表示される</li>
+                    </ul>
+                </li>
+                <li><strong>「ダウンロード」</strong> をクリックして結果をダウンロード</li>
+            </ol>
+
+            <!-- Mikihouse -->
+            <h3 id="mikihouse">3-2. Mikihouse フォーマットの変換（3ステップ）</h3>
+            <p><span class="format-badge mikihouse">Mikihouse タブ</span> を選択して操作します。</p>
+
+            <h4>ステップ1: ファイルを選択</h4>
+            <ol>
+                <li><strong>「1. INPUTファイルを選択」</strong> エリアで:
+                    <ul>
+                        <li>Mikihouse用のINPUTファイル（.xlsx）をドラッグ＆ドロップ</li>
+                        <li>または「Browse files」をクリックしてファイルを選択</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>ステップ2: 識別子を入力</h4>
+            <ol>
+                <li><strong>「2. 識別子」</strong> エリアで:
+                    <ul>
+                        <li>識別子（例: <code>M004-01</code>）を入力</li>
+                        <li>この値は出力ファイルのF1セルに表示されます</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h4>ステップ3: 変換を実行</h4>
+            <ol>
+                <li><strong>「3. 変換実行」</strong> セクションで:
+                    <ul>
+                        <li><strong>出力ファイル名</strong> を入力（デフォルト: <code>mikihouse_generated.xlsx</code>）</li>
+                        <li><strong>「変換開始」</strong> ボタンをクリック</li>
+                    </ul>
+                </li>
+                <li>変換が完了すると:
+                    <ul>
+                        <li>画面に「変換が完了しました」と表示される</li>
+                        <li><strong>「4. 変換結果」</strong> セクションに「ダウンロード」ボタンが表示される</li>
+                    </ul>
+                </li>
+                <li><strong>「ダウンロード」</strong> をクリックして結果をダウンロード</li>
+            </ol>
+
+            <!-- Error -->
+            <h3 id="error">3-3. エラーが発生した場合</h3>
+            <div class="callout callout-danger">
+                <p>変換中にエラーが発生した場合：</p>
+                <ul>
+                    <li>日本語でエラーの概要が表示されます</li>
+                    <li>「詳細エラー情報（技術者向け）」を開くと技術的な詳細を確認できます</li>
+                    <li>問題が解決しない場合はサポートへ連絡してください（<a href="#support">9. サポート</a>参照）</li>
+                </ul>
+            </div>
+
+            <!-- Output -->
+            <h3 id="output">3-4. 出力ファイルの場所</h3>
+            <p>変換後のファイルは以下に保存されます：</p>
+            <div class="file-tree">
+                <span class="folder">factory_spec_converter/</span><br>
+                └── <span class="folder">outputs/</span><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="file">mizuno_generated.xlsx</span> <span class="arrow">← Mizuno 変換結果</span><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;├── <span class="file">mikihouse_generated.xlsx</span> <span class="arrow">← Mikihouse 変換結果</span><br>
+                &nbsp;&nbsp;&nbsp;&nbsp;└── <span class="file">unknown_parts_report.json</span> <span class="arrow">← 未知部品レポート</span>
+            </div>
+
+            <!-- Section 4: Unknown Parts -->
+            <h2 id="unknown-parts">4. 未知部品への対応</h2>
+            <p>変換時に「未知の部品」が検出されることがあります。</p>
+
+            <h3>4-1. 確認方法</h3>
+            <ul>
+                <li>画面下部に「未知の部品」セクションが表示される</li>
+                <li>各部品名をクリックすると詳細（材料、最も近いマッチなど）が表示される</li>
+            </ul>
+
+            <h3>4-2. 未知の部品を追加する（画面から）</h3>
+            <div class="callout callout-info">
+                <p class="callout-title">推奨: 「部位名管理」ページを使用</p>
+            </div>
+            <ol>
+                <li>画面左側のサイドバーから <strong>「部位名管理」</strong> をクリック</li>
+                <li><strong>「新規追加」</strong> ボタンをクリック</li>
+                <li>必要な情報を入力：
+                    <ul>
+                        <li><strong>中国語名</strong>: 中国語名（複数の表記揺れを1行1つで入力）</li>
+                        <li><strong>英語名</strong>: 英語名（大文字推奨）</li>
+                        <li><strong>セクション</strong>: UPPER / BOTTOM / SUNDRIES から選択</li>
+                        <li><strong>単位</strong>: Y / PCS / PRS など</li>
+                    </ul>
+                </li>
+                <li><strong>「追加」</strong> ボタンをクリック</li>
+                <li>変更後は <strong>「保存」</strong> ボタンをクリックして保存</li>
+            </ol>
+
+            <h3>4-3. 未知の部品を追加する（JSONファイルを直接編集）</h3>
+            <p>テキストエディタで直接編集することも可能です：</p>
+            <ol>
+                <li><code>factory_spec_converter/config/parts_master.json</code> をテキストエディタで開く</li>
+                <li><code>"parts": [</code> の中に新しい部品を追加：
+                    <pre><code>{
+  "cn_names": ["新しい中国語部品名", "別の表記も可能"],
+  "en_name": "NEW ENGLISH NAME",
+  "section": "UPPER",
+  "uom": "Y"
+}</code></pre>
+                    <ul>
+                        <li><code>cn_names</code>: 中国語部品名（複数の表記揺れを配列で登録可能）</li>
+                        <li><code>en_name</code>: 英語部品名</li>
+                        <li><code>section</code>: <code>UPPER</code>, <code>BOTTOM</code>, <code>SUNDRIES</code> のいずれか</li>
+                        <li><code>uom</code>: 単位（<code>Y</code>, <code>PCS</code>, <code>PRS</code> など）</li>
+                    </ul>
+                </li>
+                <li>ファイルを保存</li>
+                <li>再度変換を実行</li>
+            </ol>
+
+            <!-- Section 5: Unknown Colors -->
+            <h2 id="unknown-colors">5. 未知の色への対応</h2>
+            <p>変換時に色が正しく変換されない場合があります。</p>
+
+            <h3>5-1. 確認方法</h3>
+            <p>生成されたExcelファイルで、COLOR列に中国語のまま表示されている場合は未知の色です。</p>
+
+            <h3>5-2. 未知の色を追加する（画面から）</h3>
+            <div class="callout callout-info">
+                <p class="callout-title">推奨: 「配色名管理」ページを使用</p>
+            </div>
+            <ol>
+                <li>画面左側のサイドバーから <strong>「配色名管理」</strong> をクリック</li>
+                <li><strong>「新規追加」</strong> ボタンをクリック</li>
+                <li>必要な情報を入力：
+                    <ul>
+                        <li><strong>中国語色名</strong>: 中国語の色名</li>
+                        <li><strong>英語色名</strong>: 英語の色名（大文字推奨）</li>
+                        <li><strong>COLOR No.</strong>:（任意）色番号があれば入力</li>
+                    </ul>
+                </li>
+                <li><strong>「追加」</strong> ボタンをクリック</li>
+                <li>変更後は <strong>「保存」</strong> ボタンをクリックして保存</li>
+            </ol>
+
+            <h3>5-3. 未知の色を追加する（JSONファイルを直接編集）</h3>
+            <ol>
+                <li><code>factory_spec_converter/config/color_mapping.json</code> をテキストエディタで開く</li>
+                <li>ファイルの最後の <code>}</code> の前に、新しい色を追加：
+                    <pre><code>"中国語の色名": {"en": "英語の色名", "color_no": null}</code></pre>
+                    <p><strong>例：「红」（赤）を追加する場合</strong></p>
+                    <pre><code>{
+  "黑": {"en": "BLACK", "color_no": null},
+  "白": {"en": "WHITE", "color_no": null},
+  "红": {"en": "RED", "color_no": null}
+}</code></pre>
+                </li>
+                <li>ファイルを保存</li>
+                <li>再度変換を実行</li>
+            </ol>
+
+            <h3>5-4. JSON編集時の注意点</h3>
+            <div class="callout callout-warning">
+                <p class="callout-title">JSONファイルを編集する際のルール</p>
+            </div>
+            <table>
+                <thead>
+                    <tr><th>ルール</th><th>正しい例</th><th>間違い例</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>各項目の間にはカンマ <code>,</code> が必要</td>
+                        <td><code>"黑": {...},</code><br><code>"白": {...}</code></td>
+                        <td><code>"黑": {...}</code><br><code>"白": {...}</code></td>
+                    </tr>
+                    <tr>
+                        <td><strong>最後の項目にはカンマ不要</strong></td>
+                        <td><code>"白": {...}</code> ← 最後なのでカンマなし</td>
+                        <td><code>"白": {...},</code> ← エラーになる</td>
+                    </tr>
+                    <tr>
+                        <td>文字列は <code>"</code> で囲む</td>
+                        <td><code>"BLACK"</code></td>
+                        <td><code>BLACK</code></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Section 6: TPG -->
+            <h2 id="tpg">6. TPGコードへの対応</h2>
+            <p>TPGコード（例: 19-4024TPG）の色名変換を行いたい場合は、TPGコード辞書に追加します。</p>
+
+            <h3>6-1. TPGコードを追加する（画面から）</h3>
+            <div class="callout callout-info">
+                <p class="callout-title">推奨: 「配色名管理」ページを使用</p>
+            </div>
+            <ol>
+                <li>画面左側のサイドバーから <strong>「配色名管理」</strong> をクリック</li>
+                <li><strong>「TPGコード管理」</strong> タブをクリック</li>
+                <li><strong>「新規追加」</strong> ボタンをクリック</li>
+                <li>必要な情報を入力：
+                    <ul>
+                        <li><strong>TPGコード</strong>: コード（例: 19-4024）</li>
+                        <li><strong>色名</strong>: 英語の色名（例: DRESS BLUES）</li>
+                    </ul>
+                </li>
+                <li><strong>「追加」</strong> ボタンをクリック</li>
+                <li>変更後は <strong>「保存」</strong> ボタンをクリックして保存</li>
+            </ol>
+
+            <h3>6-2. TPGコードを追加する（JSONファイルを直接編集）</h3>
+            <ol>
+                <li><code>factory_spec_converter/config/tpg_codes.json</code> をテキストエディタで開く</li>
+                <li>新しいコードを追加：
+                    <pre><code>{
+  "19-4024": "DRESS BLUES",
+  "18-4006": "QUIET SHADE",
+  "新しいコード": "色名"
+}</code></pre>
+                </li>
+                <li>ファイルを保存</li>
+            </ol>
+
+            <!-- Section 7: Exit -->
+            <h2 id="exit">7. ツールの終了</h2>
+            <ol>
+                <li>ブラウザのタブを閉じる</li>
+                <li>ターミナルウィンドウを閉じる</li>
+            </ol>
+
+            <!-- Section 8: Troubleshooting -->
+            <h2 id="troubleshooting">8. トラブルシューティング</h2>
+
+            <div class="qa-item">
+                <p class="qa-question">起動時にエラーが出る</p>
+                <p class="qa-answer">以下を確認してください：</p>
+                <ul>
+                    <li>Python3 がインストールされているか</li>
+                    <li>インターネットに接続されているか（初回のみ必要）</li>
+                </ul>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">「command not found: streamlit」と表示される</p>
+                <p class="qa-answer"><code>venv</code> フォルダを削除して、再度 <code>start.command</code> を実行してください：</p>
+                <ol>
+                    <li><code>factory_spec_converter</code> フォルダ内の <code>venv</code> フォルダを削除</li>
+                    <li><code>start.command</code> をダブルクリック</li>
+                </ol>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">変換結果がおかしい</p>
+                <p class="qa-answer">以下を確認してください：</p>
+                <ul>
+                    <li>入力ファイル（factory_spec.xlsx）が正しい形式か</li>
+                    <li>「未知の部品」として検出された部品がないか</li>
+                    <li>メタデータ編集画面で正しい値が入力されているか</li>
+                </ul>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">部品名が「UNKNOWN」になる</p>
+                <p class="qa-answer">「部位名管理」ページから部品を追加するか、<code>config/parts_master.json</code> に直接追加してください（<a href="#unknown-parts">4-2, 4-3参照</a>）</p>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">色が中国語のまま表示される</p>
+                <p class="qa-answer">「配色名管理」ページから色を追加するか、<code>config/color_mapping.json</code> に色を追加してください（<a href="#unknown-colors">5-2, 5-3参照</a>）</p>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">TPGコードの色名が表示されない</p>
+                <p class="qa-answer">「配色名管理」ページの「TPGコード管理」タブから追加するか、<code>config/tpg_codes.json</code> にコードを追加してください（<a href="#tpg">6参照</a>）</p>
+            </div>
+
+            <div class="qa-item">
+                <p class="qa-question">メタデータが自動入力されない</p>
+                <p class="qa-answer">ファイルを選択後、必ず「ファイルを読み込む」ボタンをクリックしてください。メタデータはファイル解析後に自動入力されます。</p>
+            </div>
+
+            <!-- Section 9: Support -->
+            <h2 id="support">9. サポート</h2>
+            <p>問題が解決しない場合は、以下の情報と一緒に担当者へ連絡してください：</p>
+            <ol>
+                <li>エラーメッセージのスクリーンショット</li>
+                <li>使用した <code>factory_spec.xlsx</code> ファイル</li>
+                <li>操作手順の説明</li>
+            </ol>
+
+            <!-- Footer -->
+            <footer>
+                <p><strong>バージョン</strong>: 3.0 &nbsp;|&nbsp; <strong>最終更新</strong>: 2025-12-15</p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Smooth scroll for anchor links -->
+    <script>
+        // Highlight active nav item on scroll
+        const sections = document.querySelectorAll('h2[id], h3[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

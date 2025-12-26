@@ -1,0 +1,79 @@
+{
+  "_comment": "中国語色名 → 英語色名の変換辞書",
+  "黑": {
+    "en": "BLACK",
+    "color_no": "BLACK"
+  },
+  "黒": {
+    "en": "BLACK",
+    "color_no": "BLACK"
+  },
+  "黑（哑光）": {
+    "en": "MATT BLACK",
+    "color_no": null
+  },
+  "白": {
+    "en": "WHITE",
+    "color_no": "WHITE"
+  },
+  "灰": {
+    "en": "GRAY",
+    "color_no": "GRAY"
+  },
+  "银": {
+    "en": "SILVER",
+    "color_no": null
+  },
+  "银877C": {
+    "en": "SILVER",
+    "color_no": "877 C"
+  },
+  "877C": {
+    "en": "SILVER",
+    "color_no": "877 C"
+  },
+  "浓银": {
+    "en": "DARK SILVER",
+    "color_no": null
+  },
+  "透明": {
+    "en": "TRANSPARENT",
+    "color_no": null
+  },
+  "配面色": {
+    "en": "COLOR MATCH",
+    "color_no": null
+  },
+  "蓝": {
+    "en": "BLUE",
+    "color_no": null
+  },
+  "藍": {
+    "en": "BLUE",
+    "color_no": null
+  },
+  "浅青": {
+    "en": "PALE BLUE",
+    "color_no": null
+  },
+  "银色": {
+    "en": "SILVER",
+    "color_no": null
+  },
+  "淺青": {
+    "en": "PALE BLUE",
+    "color_no": null
+  },
+  "灰绿": {
+    "en": "BLUE",
+    "color_no": null
+  },
+  "米粉": {
+    "en": "IVORY",
+    "color_no": null
+  },
+  "米": {
+    "en": "IVORY",
+    "color_no": null
+  }
+}

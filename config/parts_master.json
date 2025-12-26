@@ -1,0 +1,871 @@
+{
+  "_comment": "Parts Master - 部品マスタ（cn_names統合版）",
+  "parts": [
+    {
+      "cn_names": [
+        "鞋頭"
+      ],
+      "en_name": "TOE CAP",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "挡泥片外"
+      ],
+      "en_name": "MUDGUARD (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "挡泥片内"
+      ],
+      "en_name": "MUDGUARD (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "後上片"
+      ],
+      "en_name": "BACK STAY",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "中眼套"
+      ],
+      "en_name": "EYESTAY (MIDDLE)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后眼套"
+      ],
+      "en_name": "EYESTAY (BACK)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套"
+      ],
+      "en_name": "EYESTAY (FRONT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋頭鉓内"
+      ],
+      "en_name": "TOE CAP DECORATION (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋頭鉓外"
+      ],
+      "en_name": "TOE CAP DECORATION (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "OUTSIDE COUNTER-1 (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "OUTSIDE COUNTER-1 (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "VAMP DECORATION (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面鉓外"
+      ],
+      "en_name": "VAMP DECORATION (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套鉓"
+      ],
+      "en_name": "EYESTAY DECORATION",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "OUTSIDE COUNTER-2",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身饰"
+      ],
+      "en_name": "RB LINE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "VAMP&QUARTER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "舌面"
+      ],
+      "en_name": "TONGUE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套补强"
+      ],
+      "en_name": "EYESTAY DOUBLER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身鉓补强"
+      ],
+      "en_name": "RB LINE REINFORCEMENT",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "领口补强内"
+      ],
+      "en_name": "COLLAR REINFORCEMENT (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "领口补强外"
+      ],
+      "en_name": "COLLAR REINFORCEMENT (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋舌织标"
+      ],
+      "en_name": "TONGUE LABLE",
+      "section": "UPPER",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "舌裡",
+        "舌里"
+      ],
+      "en_name": "TONGUE LINING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "內滾口",
+        "内滚口",
+        "后里"
+      ],
+      "en_name": "PADDING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "前里"
+      ],
+      "en_name": "VAMP LINING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "防水條"
+      ],
+      "en_name": "SEAM REINFORCEMENT",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "舌穿带",
+        "舌穿帶"
+      ],
+      "en_name": "SHOE LACE HOLDER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋帶"
+      ],
+      "en_name": "SHOE LACE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "前襯",
+        "鞋头垫片"
+      ],
+      "en_name": "TOE PUFF",
+      "section": "UPPER",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "挡泥片补强"
+      ],
+      "en_name": "MUDGUARD REINFORCEMENT",
+      "section": "UPPER",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "后襯",
+        "後襯"
+      ],
+      "en_name": "COUNTER",
+      "section": "UPPER",
+      "uom": "PRS"
+    },
+    {
+      "cn_names": [
+        "滾口棉",
+        "滚口棉"
+      ],
+      "en_name": "COLLAR PAD",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后套内"
+      ],
+      "en_name": "OUTSIDE COUNTER (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后套外"
+      ],
+      "en_name": "OUTSIDE COUNTER (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "OUTSIDE COUNTER WINDOW",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "扣带",
+        "扣帶"
+      ],
+      "en_name": "BELT",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身",
+        "鞋面"
+      ],
+      "en_name": "VAMP & QUARTER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "领口内"
+      ],
+      "en_name": "QUARTER (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后上片"
+      ],
+      "en_name": "BACK TAB",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "後套",
+        "后套"
+      ],
+      "en_name": "OUTSIDE COUNTER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面鉓内"
+      ],
+      "en_name": "VAMP WINDOW (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身内",
+        "鞋身鉓内"
+      ],
+      "en_name": "QUARTER WINDOW (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身外",
+        "鞋身鉓外"
+      ],
+      "en_name": "QUARTER WINDOW (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身里"
+      ],
+      "en_name": "VAMP & QUARTER LINING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后套鉓"
+      ],
+      "en_name": "BACK TAB WINDOW",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼扣"
+      ],
+      "en_name": "BELT TAPE PARTS-1",
+      "section": "UPPER",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "绊带扣"
+      ],
+      "en_name": "BELT TAPE PARTS-2 (IN)",
+      "section": "UPPER",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "前眼套织带"
+      ],
+      "en_name": "SHOE LACE RING-1 (FRONT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "SHOE LACE RING-2 (IN&OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套織帶内"
+      ],
+      "en_name": "SHOE LACE RING-2 (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套織帶外"
+      ],
+      "en_name": "SHOE LACE RING-2 (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身织带"
+      ],
+      "en_name": "QUARTER TAPE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后织带外"
+      ],
+      "en_name": "QUARTER TAPE (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后织带内"
+      ],
+      "en_name": "QUARTER TAPE (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "BELT TAPE (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [],
+      "en_name": "BELT TAPE (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "后套补强"
+      ],
+      "en_name": "OUTSIDE COUNTER REINFORCEMENT",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套裡",
+        "眼套里"
+      ],
+      "en_name": "EYESTAY LINING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "毛片"
+      ],
+      "en_name": "VELCRO LOOP",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "勾片"
+      ],
+      "en_name": "VELCRO HOOK",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "中底"
+      ],
+      "en_name": "MIDSOLE",
+      "section": "BOTTOM",
+      "uom": "PRS",
+      "row_in_template": 48
+    },
+    {
+      "cn_names": [
+        "中底填腹"
+      ],
+      "en_name": "WAVE EVA",
+      "section": "BOTTOM",
+      "uom": "PRS",
+      "row_in_template": 49
+    },
+    {
+      "cn_names": [
+        "大底"
+      ],
+      "en_name": "OUTSOLE",
+      "section": "BOTTOM",
+      "uom": "PRS",
+      "row_in_template": 50
+    },
+    {
+      "cn_names": [
+        "鞋墊"
+      ],
+      "en_name": "SOCK",
+      "section": "BOTTOM",
+      "uom": "PRS",
+      "row_in_template": 51
+    },
+    {
+      "cn_names": [
+        "鞋墊商標"
+      ],
+      "en_name": "SOCK MARK",
+      "section": "BOTTOM",
+      "uom": "PRS",
+      "row_in_template": 52
+    },
+    {
+      "cn_names": [
+        "中底布"
+      ],
+      "en_name": "INSOLE",
+      "section": "BOTTOM",
+      "uom": "Y",
+      "row_in_template": 53
+    },
+    {
+      "cn_names": [],
+      "en_name": "PREVENTS SOCK FROM FLOATING",
+      "section": "BOTTOM",
+      "uom": "Y",
+      "row_in_template": 54
+    },
+    {
+      "cn_names": [
+        "ESS"
+      ],
+      "en_name": "ESS",
+      "section": "BOTTOM",
+      "uom": "PRS"
+    },
+    {
+      "cn_names": [
+        "鞋面車線"
+      ],
+      "en_name": "SEWING THREAD",
+      "section": "SUNDRIES",
+      "uom": "PRS",
+      "row_in_template": 60
+    },
+    {
+      "cn_names": [
+        "產地標"
+      ],
+      "en_name": "ITEM LABEL",
+      "section": "SUNDRIES",
+      "uom": "PCS",
+      "row_in_template": 61
+    },
+    {
+      "cn_names": [
+        "後吊",
+        "后吊"
+      ],
+      "en_name": "BACK PULL STRAP",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "扣带垫片"
+      ],
+      "en_name": "BELT LINING",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "内扣带"
+      ],
+      "en_name": "BELT PARTS (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "扣带织带"
+      ],
+      "en_name": "BELT STRAP",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "扣带鉓"
+      ],
+      "en_name": "BELT-2",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "领口鉓外"
+      ],
+      "en_name": "COLLAR REFLECTIVE (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋墊腳跟裡"
+      ],
+      "en_name": "Double-sided tape for heel area",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套里内"
+      ],
+      "en_name": "EYESTAY LINING (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "眼套里外"
+      ],
+      "en_name": "EYESTAY LINING (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "拉链"
+      ],
+      "en_name": "FASTENER",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "拉链挡片"
+      ],
+      "en_name": "FASTENER PROTECTION",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "松紧带"
+      ],
+      "en_name": "GORE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "万能补强带"
+      ],
+      "en_name": "LINING SEAM REINFORCEMENT",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身补强内"
+      ],
+      "en_name": "QUARTER REINFORCEMENT (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身补强外"
+      ],
+      "en_name": "QUARTER REINFORCEMENT (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "缩头带"
+      ],
+      "en_name": "TOE SHRINK TAPE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "舌吊"
+      ],
+      "en_name": "TONGUE TAPE",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋身滚边"
+      ],
+      "en_name": "VAMP BIND",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋墊轉印"
+      ],
+      "en_name": "SOCK LINE",
+      "section": "BOTTOM",
+      "uom": "PRS"
+    },
+    {
+      "cn_names": [
+        "前眼套"
+      ],
+      "en_name": "EYESTAY (FRONT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面飾内",
+        "鞋面饰内"
+      ],
+      "en_name": "VAMP DECORATION (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面飾外",
+        "鞋面饰外"
+      ],
+      "en_name": "VAMP DECORATION (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "领口",
+        "領口"
+      ],
+      "en_name": "COLLAR",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "舌棉"
+      ],
+      "en_name": "TONGUE PAD",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面車線2",
+        "鞋面车线2"
+      ],
+      "en_name": "SEWING THREAD-2",
+      "section": "SUNDRIES",
+      "uom": "PRS"
+    },
+    {
+      "cn_names": [
+        "扣带电绣",
+        "扣帶電繡"
+      ],
+      "en_name": "BELT EMBROIDERY",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋墊布标",
+        "鞋垫布标"
+      ],
+      "en_name": "SOCK LABEL",
+      "section": "BOTTOM",
+      "uom": "PCS"
+    },
+    {
+      "cn_names": [
+        "半插"
+      ],
+      "en_name": "INSOLE-2",
+      "section": "BOTTOM",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面补强内",
+        "鞋面補強内"
+      ],
+      "en_name": "VAMP REINFORCEMENT (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "鞋面补强外",
+        "鞋面補強外"
+      ],
+      "en_name": "VAMP REINFORCEMENT (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "領口内"
+      ],
+      "en_name": "COLLAR (IN)",
+      "section": "UPPER",
+      "uom": "Y"
+    },
+    {
+      "cn_names": [
+        "領口外"
+      ],
+      "en_name": "COLLAR (OUT)",
+      "section": "UPPER",
+      "uom": "Y"
+    }
+  ],
+  "section_anchors": {
+    "UPPER": 10,
+    "BOTTOM": 47,
+    "SUNDRIES": 59
+  },
+  "metadata_template": {
+    "season_row": 3,
+    "season_col": 3,
+    "category_row": 3,
+    "category_col": 6,
+    "sample_size_row": 3,
+    "sample_size_col": 10,
+    "customer_row": 4,
+    "customer_col": 3,
+    "nickname_row": 4,
+    "nickname_col": 6,
+    "size_range_row": 4,
+    "size_range_col": 10,
+    "plan_no_row": 5,
+    "plan_no_col": 6,
+    "country_row": 6,
+    "country_col": 3,
+    "gender_row": 6,
+    "gender_col": 6,
+    "factory_row": 7,
+    "factory_col": 3,
+    "item_no_row": 7,
+    "item_no_col": 6,
+    "last_row": 7,
+    "last_col": 10
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "parts_master": [
+    {
+      "section": "UPPER",
+      "order": 1,
+      "en_name": "TOE CAP",
+      "uom": "Y",
+      "row_in_template": 11
+    },
+    {
+      "section": "UPPER",
+      "order": 2,
+      "en_name": "MUDGUARD (OUT)",
+      "uom": "Y",
+      "row_in_template": 12
+    },
+    {
+      "section": "UPPER",
+      "order": 3,
+      "en_name": "MUDGUARD (IN)",
+      "uom": "Y",
+      "row_in_template": 13
+    },
+    {
+      "section": "UPPER",
+      "order": 4,
+      "en_name": "BACK STAY",
+      "uom": "Y",
+      "row_in_template": 14
+    },
+    {
+      "section": "UPPER",
+      "order": 5,
+      "en_name": "EYESTAY (MIDDLE)",
+      "uom": "Y",
+      "row_in_template": 15
+    },
+    {
+      "section": "UPPER",
+      "order": 6,
+      "en_name": "EYESTAY (BACK)",
+      "uom": "Y",
+      "row_in_template": 16
+    },
+    {
+      "section": "UPPER",
+      "order": 7,
+      "en_name": "EYESTAY (FRONT)",
+      "uom": "Y",
+      "row_in_template": 17
+    },
+    {
+      "section": "UPPER",
+      "order": 8,
+      "en_name": "TOE CAP DECORATION (IN)",
+      "uom": "Y",
+      "row_in_template": 18
+    },
+    {
+      "section": "UPPER",
+      "order": 9,
+      "en_name": "TOE CAP DECORATION (OUT)",
+      "uom": "Y",
+      "row_in_template": 19
+    },
+    {
+      "section": "UPPER",
+      "order": 10,
+      "en_name": "OUTSIDE COUNTER-1 (IN)",
+      "uom": "Y",
+      "row_in_template": 20
+    },
+    {
+      "section": "UPPER",
+      "order": 11,
+      "en_name": "OUTSIDE COUNTER-1 (OUT)",
+      "uom": "Y",
+      "row_in_template": 21
+    },
+    {
+      "section": "UPPER",
+      "order": 12,
+      "en_name": "VAMP DECORATION (IN)",
+      "uom": "Y",
+      "row_in_template": 22
+    },
+    {
+      "section": "UPPER",
+      "order": 13,
+      "en_name": "VAMP DECORATION (OUT)",
+      "uom": "Y",
+      "row_in_template": 23
+    },
+    {
+      "section": "UPPER",
+      "order": 14,
+      "en_name": "EYESTAY DECORATION",
+      "uom": "Y",
+      "row_in_template": 24
+    },
+    {
+      "section": "UPPER",
+      "order": 15,
+      "en_name": "OUTSIDE COUNTER-2",
+      "uom": "Y",
+      "row_in_template": 25
+    },
+    {
+      "section": "UPPER",
+      "order": 16,
+      "en_name": "RB LINE",
+      "uom": "Y",
+      "row_in_template": 26
+    },
+    {
+      "section": "UPPER",
+      "order": 17,
+      "en_name": "VAMP&QUARTER",
+      "uom": "Y",
+      "row_in_template": 27
+    },
+    {
+      "section": "UPPER",
+      "order": 18,
+      "en_name": "TONGUE",
+      "uom": "Y",
+      "row_in_template": 28
+    },
+    {
+      "section": "UPPER",
+      "order": 19,
+      "en_name": "EYESTAY DOUBLER",
+      "uom": "Y",
+      "row_in_template": 29
+    },
+    {
+      "section": "UPPER",
+      "order": 20,
+      "en_name": "RB LINE REINFORCEMENT",
+      "uom": "Y",
+      "row_in_template": 30
+    },
+    {
+      "section": "UPPER",
+      "order": 21,
+      "en_name": "COLLAR REINFORCEMENT (IN)",
+      "uom": "Y",
+      "row_in_template": 31
+    },
+    {
+      "section": "UPPER",
+      "order": 22,
+      "en_name": "COLLAR REINFORCEMENT (OUT)",
+      "uom": "Y",
+      "row_in_template": 32
+    },
+    {
+      "section": "UPPER",
+      "order": 23,
+      "en_name": "TONGUE LABLE",
+      "uom": "PCS",
+      "row_in_template": 33
+    },
+    {
+      "section": "UPPER",
+      "order": 24,
+      "en_name": "TONGUE LINING",
+      "uom": "Y",
+      "row_in_template": 34
+    },
+    {
+      "section": "UPPER",
+      "order": 25,
+      "en_name": "PADDING",
+      "uom": "Y",
+      "row_in_template": 35
+    },
+    {
+      "section": "UPPER",
+      "order": 26,
+      "en_name": "VAMP LINING",
+      "uom": "Y",
+      "row_in_template": 36
+    },
+    {
+      "section": "UPPER",
+      "order": 27,
+      "en_name": "SEAM REINFORCEMENT",
+      "uom": "Y",
+      "row_in_template": 37
+    },
+    {
+      "section": "UPPER",
+      "order": 28,
+      "en_name": "SHOE LACE HOLDER",
+      "uom": "Y",
+      "row_in_template": 38
+    },
+    {
+      "section": "UPPER",
+      "order": 29,
+      "en_name": "SHOE LACE",
+      "uom": "Y",
+      "row_in_template": 39
+    },
+    {
+      "section": "UPPER",
+      "order": 30,
+      "en_name": "TOE PUFF",
+      "uom": "PCS",
+      "row_in_template": 40
+    },
+    {
+      "section": "UPPER",
+      "order": 31,
+      "en_name": "MUDGUARD REINFORCEMENT",
+      "uom": "PCS",
+      "row_in_template": 41
+    },
+    {
+      "section": "UPPER",
+      "order": 32,
+      "en_name": "COUNTER",
+      "uom": "PRS",
+      "row_in_template": 42
+    },
+    {
+      "section": "UPPER",
+      "order": 33,
+      "en_name": "COLLAR PAD",
+      "uom": "Y",
+      "row_in_template": 43
+    },
+    {
+      "section": "BOTTOM",
+      "order": 1,
+      "en_name": "MIDSOLE",
+      "uom": "PRS",
+      "row_in_template": 48
+    },
+    {
+      "section": "BOTTOM",
+      "order": 2,
+      "en_name": "WAVE EVA",
+      "uom": "PRS",
+      "row_in_template": 49
+    },
+    {
+      "section": "BOTTOM",
+      "order": 3,
+      "en_name": "OUTSOLE",
+      "uom": "PRS",
+      "row_in_template": 50
+    },
+    {
+      "section": "BOTTOM",
+      "order": 4,
+      "en_name": "SOCK",
+      "uom": "PRS",
+      "row_in_template": 51
+    },
+    {
+      "section": "BOTTOM",
+      "order": 5,
+      "en_name": "SOCK MARK",
+      "uom": "PRS",
+      "row_in_template": 52
+    },
+    {
+      "section": "BOTTOM",
+      "order": 6,
+      "en_name": "INSOLE",
+      "uom": "Y",
+      "row_in_template": 53
+    },
+    {
+      "section": "BOTTOM",
+      "order": 7,
+      "en_name": "PREVENTS SOCK FROM FLOATING",
+      "uom": "Y",
+      "row_in_template": 54
+    },
+    {
+      "section": "SUNDRIES",
+      "order": 1,
+      "en_name": "SEWING THREAD",
+      "uom": "PRS",
+      "row_in_template": 60
+    },
+    {
+      "section": "SUNDRIES",
+      "order": 2,
+      "en_name": "ITEM LABEL",
+      "uom": "PCS",
+      "row_in_template": 61
+    }
+  ],
+  "section_anchors": {
+    "UPPER": 10,
+    "BOTTOM": 47,
+    "SUNDRIES": 59
+  },
+  "metadata_template": {
+    "season_row": 3,
+    "season_col": 3,
+    "category_row": 3,
+    "category_col": 6,
+    "sample_size_row": 3,
+    "sample_size_col": 10,
+    "customer_row": 4,
+    "customer_col": 3,
+    "nickname_row": 4,
+    "nickname_col": 6,
+    "size_range_row": 4,
+    "size_range_col": 10,
+    "plan_no_row": 5,
+    "plan_no_col": 6,
+    "country_row": 6,
+    "country_col": 3,
+    "gender_row": 6,
+    "gender_col": 6,
+    "factory_row": 7,
+    "factory_col": 3,
+    "item_no_row": 7,
+    "item_no_col": 6,
+    "last_row": 7,
+    "last_col": 10
+  }
+}

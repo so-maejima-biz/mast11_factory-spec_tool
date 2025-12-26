@@ -1,0 +1,1196 @@
+{
+  "metadata": {
+    "sample_no": "F605",
+    "colors": [
+      "A001",
+      "A002",
+      "A004",
+      "A005",
+      "A006"
+    ],
+    "sample_size": "27.0#",
+    "last_no": "8N-061UNW",
+    "eva_mold_no": "MF-128MEC",
+    "rb_mold_no": "MF-128MEC",
+    "insole_mold_no": "刀斩",
+    "customer": "MIZUNO"
+  },
+  "parts": [
+    {
+      "no": 1,
+      "cn_name": "鞋頭",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 2,
+      "cn_name": "挡泥片外",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 3,
+      "cn_name": "挡泥片内",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 4,
+      "cn_name": "後上片",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 5,
+      "cn_name": "中眼套",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 6,
+      "cn_name": "后眼套",
+      "material": "54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 7,
+      "cn_name": "眼套",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 8,
+      "cn_name": "鞋頭鉓内",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 9,
+      "cn_name": "鞋頭鉓外",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 10,
+      "cn_name": "后套内",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 11,
+      "cn_name": "后套外",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 12,
+      "cn_name": "鞋面鉓内",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        }
+      }
+    },
+    {
+      "no": 13,
+      "cn_name": "鞋面鉓外",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m BDM纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A005": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        },
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        }
+      }
+    },
+    {
+      "no": 14,
+      "cn_name": "眼套鉓",
+      "material": "54\"*1.2mm B8L纹PU  Y3U基布 抗虹吸 c0无氟配方 / 54\"*1.2m/m B98纹PU Y3U基布 抗虹吸 c0无氟配方",
+      "supplier": "南亚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG",
+          "color_no": "18-4006TPG"
+        },
+        "A005": {
+          "color": "17-0000TPG",
+          "color_no": "17-0000TPG"
+        },
+        "A006": {
+          "color": "银877C",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 15,
+      "cn_name": "后套鉓",
+      "material": "39\"*0.8m/m 3M反光材",
+      "supplier": "嘉卓/本厂",
+      "colors": {
+        "A001": {
+          "color": "浓银",
+          "color_no": null
+        },
+        "A002": {
+          "color": "浓银",
+          "color_no": null
+        },
+        "A004": {
+          "color": "浓银",
+          "color_no": null
+        },
+        "A005": {
+          "color": "银",
+          "color_no": null
+        },
+        "A006": {
+          "color": "银",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 16,
+      "cn_name": "鞋身饰",
+      "material": "54\"*1.2m/m B98 纹 Y3U基布 抗虹吸+1.0mm不织布抗虹吸c0无氟配方+1色印压 / 54\"*1.2m/m B8L 纹 Y3U基布 抗虹吸+1.0mm不织布抗虹吸c0无氟配方+1色印压",
+      "supplier": "南亚/联豪/本厂",
+      "colors": {
+        "A001": {
+          "color": "黑 +黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑 +黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "黑 +黑+银",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TPG+黑+19-4024TPG",
+          "color_no": "18-4006TPG+黑+19-4024TPG"
+        },
+        "A006": {
+          "color": "19-5408TPG+黑+银",
+          "color_no": "19-5408TPG+黑+银"
+        }
+      }
+    },
+    {
+      "no": 17,
+      "cn_name": "鞋面",
+      "material": "54\"*470g W23115三明治網布上轻浆加硬抗虹吸c0无氟配方",
+      "supplier": "盈鑫",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 18,
+      "cn_name": "舌面",
+      "material": "54\"*470g W23115三明治網布上轻浆加硬抗虹吸c0无氟配方",
+      "supplier": "盈鑫",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 19,
+      "cn_name": "眼套补强",
+      "material": "54\"*0.9mm 6700 乱丝纹 單面上自粘",
+      "supplier": "联豪",
+      "colors": {
+        "A001": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A002": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A004": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A005": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A006": {
+          "color": "灰",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 20,
+      "cn_name": "鞋身鉓补强",
+      "material": "54\"*0.9mm 6700 乱丝纹 單面上自粘",
+      "supplier": "联豪",
+      "colors": {
+        "A001": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A002": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A004": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A005": {
+          "color": "灰",
+          "color_no": null
+        },
+        "A006": {
+          "color": "灰",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 21,
+      "cn_name": "领口补强内",
+      "material": "54\"*1.5m/mEVA 單面上自粘",
+      "supplier": "佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 22,
+      "cn_name": "领口补强外",
+      "material": "54\"*1.5m/mEVA 單面上自粘",
+      "supplier": "佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 23,
+      "cn_name": "鞋舌织标",
+      "material": "WBZ19753三色织标 底上/底下/LOGO鸟形",
+      "supplier": "佳品",
+      "colors": {
+        "A001": {
+          "color": "黑/19-0201TPG\n /19-3910TPG",
+          "color_no": "黑/19-0201TPG\n /19-3910TPG"
+        },
+        "A002": {
+          "color": "黑/19-0201TPG\n /19-3910TPG",
+          "color_no": "黑/19-0201TPG\n /19-3910TPG"
+        },
+        "A004": {
+          "color": "19-4024TPG/18-4006TPG\n/18-4006TPG",
+          "color_no": "19-4024TPG/18-4006TPG\n/18-4006TPG"
+        },
+        "A005": {
+          "color": "白/黑/\n19-1543TPG",
+          "color_no": "白/黑/\n19-1543TPG"
+        },
+        "A006": {
+          "color": "白/19-5408TPG\n/黑",
+          "color_no": "白/19-5408TPG\n/黑"
+        }
+      }
+    },
+    {
+      "no": 24,
+      "cn_name": "舌裡",
+      "material": "44\"*220gJV-B101-R+4m/mK329+32GT/C",
+      "supplier": "佳威/佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑+黑 +黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑+黑 +黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TCX+黑 +黑",
+          "color_no": "18-4006TCX+黑 +黑"
+        },
+        "A005": {
+          "color": "黑+黑 +黑",
+          "color_no": null
+        },
+        "A006": {
+          "color": "COOL gray3C+浅青+白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 25,
+      "cn_name": "后里",
+      "material": "44\"*220gJV-B101-R+4m/mK329+0.025mm防水膜+32GT/C",
+      "supplier": "佳威/佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TCX+黑 +透明+黑",
+          "color_no": "18-4006TCX+黑 +透明+黑"
+        },
+        "A005": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A006": {
+          "color": "COOL gray3C+浅青+白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 26,
+      "cn_name": "前里",
+      "material": "44\"*220gJV-B101-R+4m/mK329+0.025mm防水膜+32GT/C",
+      "supplier": "佳威/佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "18-4006TCX+黑 +透明+黑",
+          "color_no": "18-4006TCX+黑 +透明+黑"
+        },
+        "A005": {
+          "color": "黑+黑 +透明+黑",
+          "color_no": null
+        },
+        "A006": {
+          "color": "COOL gray3C+浅青+白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 27,
+      "cn_name": "防水條",
+      "material": "22m/mMB215透明防水條",
+      "supplier": "启昌(中国)",
+      "colors": {
+        "A001": {
+          "color": "透明",
+          "color_no": null
+        },
+        "A002": {
+          "color": "透明",
+          "color_no": null
+        },
+        "A004": {
+          "color": "透明",
+          "color_no": null
+        },
+        "A005": {
+          "color": "透明",
+          "color_no": null
+        },
+        "A006": {
+          "color": "透明",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 28,
+      "cn_name": "舌穿带",
+      "material": "12m/m 单色细纹织带 DA112",
+      "supplier": "源欣",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "19-4024TPG",
+          "color_no": "19-4024TPG"
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 29,
+      "cn_name": "鞋帶",
+      "material": "6m/m 棉帶 VNKH21-04（100%回收料）",
+      "supplier": "源欣",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "16-4703TPG",
+          "color_no": "16-4703TPG"
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 30,
+      "cn_name": "鞋面車線",
+      "material": "#30 防水線  c0无氟配方",
+      "supplier": "源欣",
+      "colors": {
+        "A001": {
+          "color": "配面色",
+          "color_no": null
+        },
+        "A002": {
+          "color": "配面色",
+          "color_no": null
+        },
+        "A004": {
+          "color": "配面色",
+          "color_no": null
+        },
+        "A005": {
+          "color": "配面色",
+          "color_no": null
+        },
+        "A006": {
+          "color": "配面色",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 31,
+      "cn_name": "前襯",
+      "material": "36''*0.8m/m 細布底熱熔膠 DB08A2",
+      "supplier": "东宝",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 32,
+      "cn_name": "挡泥片补强",
+      "material": "36''*0.6m/m水刺布热熔胶 DB06PE（SK）",
+      "supplier": "东宝",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 33,
+      "cn_name": "后襯",
+      "material": "EVA COUNTER #M-112 50D康特  (24.5-25.5#、26-27.5#、28-29.5#,30-31.5#)",
+      "supplier": "三联（越）",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 34,
+      "cn_name": "滾口棉",
+      "material": "54\"*12m/m F50  （下沿磨斜）",
+      "supplier": "佳洋",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 35,
+      "cn_name": "中底",
+      "material": "EVAＭＤ   硬度：55±3E",
+      "supplier": "鑫诚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "14-4203TPG",
+          "color_no": "14-4203TPG"
+        },
+        "A005": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        },
+        "A006": {
+          "color": "11-0602TPG",
+          "color_no": "11-0602TPG"
+        }
+      }
+    },
+    {
+      "no": 36,
+      "cn_name": "中底填腹",
+      "material": "EVAＭＤ   硬度：45±3E",
+      "supplier": "鑫诚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A006": {
+          "color": "17-1330TPG",
+          "color_no": "17-1330TPG"
+        }
+      }
+    },
+    {
+      "no": 37,
+      "cn_name": "大底",
+      "material": "双硬度RB    硬度：65±3A /70±3A(JL-X10) （如左图参照）",
+      "supplier": "鑫诚",
+      "colors": {
+        "A001": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A004": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A005": {
+          "color": "黑",
+          "color_no": null
+        },
+        "A006": {
+          "color": "17-1330TPG",
+          "color_no": "17-1330TPG"
+        }
+      }
+    },
+    {
+      "no": 38,
+      "cn_name": "鞋墊",
+      "material": "44\"180gJV-HB0113ATB（NC抗菌防臭）+5m/m C084 PU FOAM 30°±4E  鞋墊 （斩刀斩同f245）",
+      "supplier": "佳威/佳洋",
+      "colors": {
+        "A001": {
+          "color": "黑+蓝",
+          "color_no": null
+        },
+        "A002": {
+          "color": "黑+蓝",
+          "color_no": null
+        },
+        "A004": {
+          "color": "黑+蓝",
+          "color_no": null
+        },
+        "A005": {
+          "color": "黑+蓝",
+          "color_no": null
+        },
+        "A006": {
+          "color": "14-4202TPX+蓝",
+          "color_no": "14-4202TPX+蓝"
+        }
+      }
+    },
+    {
+      "no": 39,
+      "cn_name": "鞋墊商標",
+      "material": "一色轉印      LOGO",
+      "supplier": "本厂",
+      "colors": {
+        "A001": {
+          "color": "19-3910TPG",
+          "color_no": "19-3910TPG"
+        },
+        "A002": {
+          "color": "19-3910TPG",
+          "color_no": "19-3910TPG"
+        },
+        "A004": {
+          "color": "19-3910TPG",
+          "color_no": "19-3910TPG"
+        },
+        "A005": {
+          "color": "19-3910TPG",
+          "color_no": "19-3910TPG"
+        },
+        "A006": {
+          "color": "19-3910TPG",
+          "color_no": "19-3910TPG"
+        }
+      }
+    },
+    {
+      "no": 40,
+      "cn_name": "產地標",
+      "material": "三色轉印 (防渗透）",
+      "supplier": "国祥",
+      "colors": {
+        "A001": {
+          "color": "白/黑/藍",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白/黑/藍",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白/黑/藍",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白/黑/藍",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白/黑/藍",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 41,
+      "cn_name": "中底布",
+      "material": "44\"*160gK230網布上中漿加硬+4m/m K329+32GT/C",
+      "supplier": "盈鑫/佳洋",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    },
+    {
+      "no": 42,
+      "cn_name": "鞋墊腳跟裡",
+      "material": "白色100u超強双面膠 20mm *50Y (貼在反面后跟40mm長)",
+      "supplier": "中国",
+      "colors": {
+        "A001": {
+          "color": "白",
+          "color_no": null
+        },
+        "A002": {
+          "color": "白",
+          "color_no": null
+        },
+        "A004": {
+          "color": "白",
+          "color_no": null
+        },
+        "A005": {
+          "color": "白",
+          "color_no": null
+        },
+        "A006": {
+          "color": "白",
+          "color_no": null
+        }
+      }
+    }
+  ]
+}
